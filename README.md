@@ -1,4 +1,4 @@
-# Safa Optik
+# Safa Optik Gampa
 
 Website informasi publik untuk Safa Optik, toko kacamata yang juga menyediakan
 praktik dokter spesialis mata. Website ini bukan toko online: tidak ada
