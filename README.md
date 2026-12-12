@@ -97,3 +97,5 @@ pertahankan ukuran foto responsif sesuai kelas bagian terkait.
 - Font Manrope dimuat dari Google Fonts; jika koneksi tidak tersedia, browser
   menggunakan font sans-serif pengganti.
 - Hormati pengaturan gerak pengguna melalui `prefers-reduced-motion`.
+
+Kabari Terlebih dahulu jika ingin konsultasi dengan dokter
